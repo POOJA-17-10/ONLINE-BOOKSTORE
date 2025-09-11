@@ -10,7 +10,6 @@ function Home() {
       <section className='HomePageImage'>
        <img src={HomepageImage} alt="HomePageImage" className="hero-image" />
       </section>
-      <button className="learn-more-btn">Learn More</button>
       </div>
   )
 }
