@@ -5,7 +5,7 @@ function Header() {
   return (
     <div>
     <header className="Header">
-            <h1>📚 Online Book Store</h1>
+            <h1>📚<b>EBookStore</b></h1>
                 <nav>
                     <ul className="nav-links">
                         <li><a href="/">Home</a></li>
