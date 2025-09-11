@@ -7,6 +7,7 @@ function Header() {
     <header className="Header">
             <h1>📚<b>EBookStore</b></h1>
                 <nav>
+                  <b>
                     <ul className="nav-links">
                         <li><a href="/">Home</a></li>
                         <li><a href="/books">Books</a></li>
@@ -20,6 +21,7 @@ function Header() {
                         <li><a href="/login">Login</a></li>
                         <li><a href="/register">Register</a></li>
                     </ul>
+                  </b>
                 </nav>
         </header>
     </div>
