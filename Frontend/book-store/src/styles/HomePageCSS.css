@@ -1,0 +1,21 @@
+.HomepageImage {
+  position: relative;
+  width: 100%;
+  height: 500px; /* adjust as needed */
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.learn-more-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #ff7f00;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
